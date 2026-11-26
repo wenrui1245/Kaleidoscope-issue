@@ -1,7 +1,7 @@
 # Kaleidoscope-issue
 这是为了方便开发者标记有哪些需求需要完成而开放的问题反馈仓库。功能请求以及bug反馈都可以在issue中提交，并由开发者审核。反馈后记得在QQ群里@开发者哦~ 
 
-有关Phobos-Recloud的问题反馈请移步**[Phobos-Recya](https://github.com/wenrui1245/Phobos-Recya)**提issue，这里不作受理。
+有关Phobos-Recloud的问题反馈请移步**[Phobos-Recloud](https://github.com/wenrui1245/Phobos-Recloud/tree/Mix-ECpack)**提issue，这里不作受理。
 ## Bug反馈
 反馈bug时需要注意标注你都使用了什么平台，预期行为如何，当前行为如何。
 ## 新功能请求
